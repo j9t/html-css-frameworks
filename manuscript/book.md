@@ -9,4 +9,4 @@ Kontaktieren Sie +34-624419643 oder press@meiert.com für Fragen und weitere Inf
 
 Folgen Sie [Jens Oliver Meiert auf Mastodon](https://mas.to/@j9t) ([und anderen Netzwerken](https://meiert.com/contact/)).
 
-[1.5.0]
+[1.5.1]
