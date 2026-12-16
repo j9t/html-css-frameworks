@@ -18,11 +18,11 @@ Wenn wir Wartungsarbeiten nur noch bei größeren strukturellen Änderungen oder
 
 Wartung heißt nicht, ein Framework kontinuierlich zu _verändern_. Das kann sogar schädlich sein, besonders bei externen Frameworks, weil hier das Echo von Entwicklern, Nutzern, sogar Endnutzern stärker ausfallen kann und gleichzeitig weniger zu beeinflussen ist. Ein Framework sollte vielmehr kontinuierlich überwacht, getestet und punktuell verbessert werden, um es funktionsfähig und aktuell zu halten. Solch Pflege zahlt sich auf viele Arten aus, sei es dadurch, dass sie den Bedarf nach drastischeren Anpassungen minimiert (wie Relaunches, die immer kostspielig sind), oder weil jeder, ob Nutzer oder Entwickler, nah am Framework bleibt und damit besser mit diesem vertraut wird und arbeiten kann.
 
-I> ### Eine Vision für Webentwicklung
-I>
-I> Es gibt eine Sache, die jeder Webentwickler anstreben sollte: minimales, semantisch angemessenes, valides HTML zu schreiben und dieses nie mehr zu ändern. »Nie« nicht im Sinne von Leugnen und Ablehnen, weil strukturelle Änderungen natürlich immer notwendig sein und Anpassungen erfordern können, sondern im Sinne eines Leitsatzes. Die Idee minimalen, semantisch korrekten, validen Markups kitzelt das Optimum aus uns heraus. Es führt uns dabei nicht nur zu hoher Qualität, sondern treibt uns an, größere Kräfte in unseren Stylesheets und Skripten zu erwerben und freizusetzen. Die Vision ist eine von höchster Effizienz, um präsentationsbezogene Anpassungen nur durch CSS- und verhaltensbezogene nur durch JavaScript-Änderungen vorzunehmen. HTML, designagnostisch wie dieses sein sollte, wurde schon immer unterschätzt – und ist tatsächlich am schwersten, gut zu schreiben.
-I>
-I> Ob diese Art des Handwerks im aktuellen Paradigma komponentenbasierter Entwicklung noch so große Bedeutung hat wie noch vor Jahren, kann hinterfragt werden – negiert aber nicht grundsätzlich alle Vorteile [minimalen, änderungsresistenteren Codes](https://meiert.com/de/publications/articles/20191128/).
+A> ### Eine Vision für Webentwicklung
+A>
+A> Es gibt eine Sache, die jeder Webentwickler anstreben sollte: minimales, semantisch angemessenes, valides HTML zu schreiben und dieses nie mehr zu ändern. »Nie« nicht im Sinne von Leugnen und Ablehnen, weil strukturelle Änderungen natürlich immer notwendig sein und Anpassungen erfordern können, sondern im Sinne eines Leitsatzes. Die Idee minimalen, semantisch korrekten, validen Markups kitzelt das Optimum aus uns heraus. Es führt uns dabei nicht nur zu hoher Qualität, sondern treibt uns an, größere Kräfte in unseren Stylesheets und Skripten zu erwerben und freizusetzen. Die Vision ist eine von höchster Effizienz, um präsentationsbezogene Anpassungen nur durch CSS- und verhaltensbezogene nur durch JavaScript-Änderungen vorzunehmen. HTML, designagnostisch wie dieses sein sollte, wurde schon immer unterschätzt – und ist tatsächlich am schwersten, gut zu schreiben.
+A>
+A> Ob diese Art des Handwerks im aktuellen Paradigma komponentenbasierter Entwicklung noch so große Bedeutung hat wie noch vor Jahren, kann hinterfragt werden – negiert aber nicht grundsätzlich alle Vorteile [minimalen, änderungsresistenteren Codes](https://meiert.com/de/publications/articles/20191128/).
 
 ## Mangel an Genauigkeit
 

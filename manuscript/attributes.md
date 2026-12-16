@@ -14,30 +14,30 @@ Dann verändern sich Anforderungen mit der Zeit: Wie arbeiten wir später mit de
 
 Das Verlangen nach Qualität ist lediglich vernünftig und professionell. Wir können mehr Vertrauen in ein Framework haben, wenn es auf unsere Bedürfnisse zugeschnitten, wenn es benutzerfreundlich und wenn es erweiterbar ist. Diese drei besonderen Attribute wollen wir uns näher anschauen und dabei die Optionen herausarbeiten, die Entwickler haben, Frameworks auch entsprechend zu bauen.
 
-I> ### Über Qualität
-I>
-I> Es ist leicht, »Qualität« zu sagen und »ja, will ich auch«. Aber was genau ist Qualität? Oder, nach dem bereits Behandelten, was ist Code von Qualität? Wenn wir darüber nachdenken – vielleicht genau jetzt, ohne weiterzulesen – werden wir keine Mühen haben, mehr als nur die Ideale »maßgeschneidert«, »benutzerfreundlich« und »erweiterbar« zu finden. So gibt es auch:
-I>
-I> * schnell
-I> * zugänglich/barrierefrei
-I> * semantisch
-I> * robust
-I> * skalierbar
-I> * dokumentiert
-I> * wartbar
-I> * valid
-I> * selbsterklärend
-I> * konsistent
-I> * »State of the Art«
-I> * einfach
-I> * kompakt
-I> * flexibel
-I> * getestet
-I> * fehlertolerant
-I> * selbstkorrigierend
-I> * »automagisch«
-I>
-I> … und dies umfasst noch nicht mal irgendwelche emotionalen Eigenschaften, die man noch mit Qualität in Verbindung bringen könnte, wie »angenehm« oder vielleicht »unterhaltsam«. Qualität hat viele Facetten.
+A> ### Über Qualität
+A>
+A> Es ist leicht, »Qualität« zu sagen und »ja, will ich auch«. Aber was genau ist Qualität? Oder, nach dem bereits Behandelten, was ist Code von Qualität? Wenn wir darüber nachdenken – vielleicht genau jetzt, ohne weiterzulesen – werden wir keine Mühen haben, mehr als nur die Ideale »maßgeschneidert«, »benutzerfreundlich« und »erweiterbar« zu finden. So gibt es auch:
+A>
+A> * schnell
+A> * zugänglich/barrierefrei
+A> * semantisch
+A> * robust
+A> * skalierbar
+A> * dokumentiert
+A> * wartbar
+A> * valid
+A> * selbsterklärend
+A> * konsistent
+A> * »State of the Art«
+A> * einfach
+A> * kompakt
+A> * flexibel
+A> * getestet
+A> * fehlertolerant
+A> * selbstkorrigierend
+A> * »automagisch«
+A>
+A> … und dies umfasst noch nicht mal irgendwelche emotionalen Eigenschaften, die man noch mit Qualität in Verbindung bringen könnte, wie »angenehm« oder vielleicht »unterhaltsam«. Qualität hat viele Facetten.
 
 ## 1. Ein Framework sollte maßgeschneidert sein
 
@@ -117,6 +117,6 @@ Um ein Framework erweiterbar zu machen sollte man:
 * spezifizieren, wo neuer und selten gebrauchter Code landen sollte;
 * neuen und selten gebrauchten Code regelmäßig überprüfen, um ihn entweder näher am oder im Framework zu verorten oder zu entfernen.
 
-D> Ich habe diese Regeln trotz meiner Erfahrungen und Überzeugungen eher als »starke Empfehlungen« ausgedrückt. Ich war ehemals versucht, »müssen«, »müssen«, »müssen« zu schreiben. Wann auch immer wir mehr Dogma in unserem Entwicklerleben wünschen, benutzen wir dieses Verb. Letztendlich aber haben große Teile dieses Buchs ihren Ursprung noch in der Webentwicklungswelt von vor fünf bis zehn Jahren (weitere Aktualisierungen sollten das Buch weiter nach vorne schieben), und gibt es nicht nur neuere Tooling-Optionen, sondern auch [andere Schulen](https://meiert.com/blog/two-paradigms/) [und Philosophien](https://meiert.com/blog/css-extremes/) – Philosophien, die dank z.B. Tree-Shaking gar nichts verwerfliches daran entdecken können, wenn in irgendeiner Ecke Code liegt, der nicht verwendet wird. Das muss man eigentlich sezieren und sich näher anschauen, aber genau das macht dieses Buch noch nicht.
-D>
-D> Ein weiterer Punkt: Egal wie es um die Qualität eines Frameworks beschaffen ist, seine Einsatzziele kennen nur seine Nutzer, diejenigen die ein Framework für ein bestimmtes Projekt wählen und einsetzen. Frameworks sind dann vielleicht ein bisschen wie Autos: Ein gutes Auto sollte, sagen wir mal, sicher, leicht handhabbar und wirtschaftlich sein. Vergleichbar wie man sagen kann, dass ein gutes Framework maßgeschneidert, benutzerfreundlich und erweiterbar sein sollte. Der Autobauer und der Frameworks-Entwickler können hier Qualität abliefern. Aber genauso wie es dann auf die Fahrer ankommt, zu sagen, wo sie mit ihren Autos denn hin wollen, kommt es letztlich auf die Framework-Nutzer an, das Fahrtziel ihres Frameworks festzulegen. Wir können Frameworks genauso an die Wand fahren wie Autos. Egal, wie gut sie sind.
+A> Ich habe diese Regeln trotz meiner Erfahrungen und Überzeugungen eher als »starke Empfehlungen« ausgedrückt. Ich war ehemals versucht, »müssen«, »müssen«, »müssen« zu schreiben. Wann auch immer wir mehr Dogma in unserem Entwicklerleben wünschen, benutzen wir dieses Verb. Letztendlich aber haben große Teile dieses Buchs ihren Ursprung noch in der Webentwicklungswelt von vor fünf bis zehn Jahren (weitere Aktualisierungen sollten das Buch weiter nach vorne schieben), und gibt es nicht nur neuere Tooling-Optionen, sondern auch [andere Schulen](https://meiert.com/blog/two-paradigms/) [und Philosophien](https://meiert.com/blog/css-extremes/) – Philosophien, die dank z.B. Tree-Shaking gar nichts verwerfliches daran entdecken können, wenn in irgendeiner Ecke Code liegt, der nicht verwendet wird. Das muss man eigentlich sezieren und sich näher anschauen, aber genau das macht dieses Buch noch nicht.
+A>
+A> Ein weiterer Punkt: Egal wie es um die Qualität eines Frameworks beschaffen ist, seine Einsatzziele kennen nur seine Nutzer, diejenigen die ein Framework für ein bestimmtes Projekt wählen und einsetzen. Frameworks sind dann vielleicht ein bisschen wie Autos: Ein gutes Auto sollte, sagen wir mal, sicher, leicht handhabbar und wirtschaftlich sein. Vergleichbar wie man sagen kann, dass ein gutes Framework maßgeschneidert, benutzerfreundlich und erweiterbar sein sollte. Der Autobauer und der Frameworks-Entwickler können hier Qualität abliefern. Aber genauso wie es dann auf die Fahrer ankommt, zu sagen, wo sie mit ihren Autos denn hin wollen, kommt es letztlich auf die Framework-Nutzer an, das Fahrtziel ihres Frameworks festzulegen. Wir können Frameworks genauso an die Wand fahren wie Autos. Egal, wie gut sie sind.
