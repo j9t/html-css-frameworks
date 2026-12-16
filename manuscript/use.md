@@ -60,10 +60,10 @@ Das Beispiel, einfach wie es ist, zeigt wie eine scheinbar triviale Änderung gr
 
 Was kann man stattdessen tun? Bei internen Frameworks sollte man selbstverständlich nicht irgendwo Dinge überschreiben, sondern entweder das Framework direkt anpassen oder die Dinge so lassen, wie sie sind. Bei externen Frameworks sollte man entweder dasselbe tun – die Dinge so lassen – oder ein separates Pattern, ein anderes Element entwickeln, das die entsprechende Aufgabe übernimmt (wie z.B. ein alternativer Header, mit anderem Markup). Framework-Forks oder -Patches sollte man vermeiden. Es ist besser, wenn wir versuchen, die Dinge direkt an der Wurzel zu lösen – oder überhaupt nicht, was uns zu Handlungen motivieren kann, die _auf lange Sicht besser_ sind (wie das Framework doch direkt zu verbessern, es zu wechseln oder eins zu bauen, das auf uns zugeschnitten ist).
 
-D> Je komplexer das Projekt und je größer die Organisation, desto schwieriger ist es, die hier nötige Disziplin aufzubringen. Aber jeder, der mit einem Framework arbeitet, tut gut daran, diese Regeln in Erinnerung zu behalten und zu befolgen, um höchstmögliche Konsistenz und Qualität zu erreichen.
+A> Je komplexer das Projekt und je größer die Organisation, desto schwieriger ist es, die hier nötige Disziplin aufzubringen. Aber jeder, der mit einem Framework arbeitet, tut gut daran, diese Regeln in Erinnerung zu behalten und zu befolgen, um höchstmögliche Konsistenz und Qualität zu erreichen.
 
-I> ### Überschreiben vs. Erweitern
-I>
-I> In früheren Fassungen dieses Buchs gab es hier einen Info-Kasten, der aufschlüsselte, welche Formen es gibt, Code zu überschreiben und zu erweitern. Dieser meinte es etwas sehr gut, und machte die Sache unnötig kompliziert. Der Info-Kasten schloss aber mit einem Absatz, der wenig verändert bleiben soll:
-I>
-I> Der Punkt ist, dass besonders im Fall von CSS Überschreiben zu Nebeneffekten und Inkonsistenzen führen und unsere Arbeit erschweren kann. An anderer Stelle – in derselben oder einer anderen Datei – CSS-Regeln zu überschreiben führt leicht zu zwei Herausforderungen: Zum einen, was passiert genau (warum greift der ursprüngliche Code nicht mehr?); zum anderen, wo passiert was? Diesem Drang zu widerstehen, ansonsten aber möglichst nah an der Ursprungsstelle Anpassungen vorzunehmen, verursacht deutlich weniger Probleme.
+A> ### Überschreiben vs. Erweitern
+A>
+A> In früheren Fassungen dieses Buchs gab es hier einen Info-Kasten, der aufschlüsselte, welche Formen es gibt, Code zu überschreiben und zu erweitern. Dieser meinte es etwas sehr gut, und machte die Sache unnötig kompliziert. Der Info-Kasten schloss aber mit einem Absatz, der wenig verändert bleiben soll:
+A>
+A> Der Punkt ist, dass besonders im Fall von CSS Überschreiben zu Nebeneffekten und Inkonsistenzen führen und unsere Arbeit erschweren kann. An anderer Stelle – in derselben oder einer anderen Datei – CSS-Regeln zu überschreiben führt leicht zu zwei Herausforderungen: Zum einen, was passiert genau (warum greift der ursprüngliche Code nicht mehr?); zum anderen, wo passiert was? Diesem Drang zu widerstehen, ansonsten aber möglichst nah an der Ursprungsstelle Anpassungen vorzunehmen, verursacht deutlich weniger Probleme.
