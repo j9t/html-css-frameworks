@@ -1,6 +1,6 @@
 # Frameworks entwickeln
 
-Frameworks zu entwickeln ist eine Kunst, die mit einer Menge Verantwortung einhergeht, und externe Frameworks muten dabei wie Draufgängertum an. Wie dieses Buch bisher festhält, ist es notwendigerweise am schwierigsten, ein externes Framework zu bauen, weil wir die Bedürfnisse anderer Projekte nicht kennen _können_. Aus diesem Grund kommen Entwickler von externen Frameworks zwangsläufig in die Lage, ein Framework auszuliefern, dem es irgendwo an etwas mangelt – oder das zuviel bietet.
+Frameworks zu entwickeln ist eine Kunst, die mit einer Menge Verantwortung einhergeht, und externe Frameworks muten dabei wie Draufgängertum an. Wie dieses Buch bisher festhält, ist es notwendigerweise am schwierigsten, ein externes Framework zu bauen, weil wir die Bedürfnisse anderer Projekte nicht kennen _können_. Aus diesem Grund kommen Entwickler von externen Frameworks zwangsläufig in die Lage, ein Framework auszuliefern, dem es irgendwo an etwas mangelt – oder das zu viel bietet.
 
 Der folgende Abschnitt beschreibt die Grundlagen für die Entwicklung eines Frameworks, mit speziellem Bezug auf die Arbeit in einer größeren Organisation.
 
